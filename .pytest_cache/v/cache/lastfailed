@@ -1,0 +1,5 @@
+{
+  "test_cart.py::test_add_cheeseburger_to_cart[burger_king_ghdor-2037583774-1]": true,
+  "test_menu.py::test_view_cheeseburger_card[burger_king_ghdor-\\u0427\\u0438\\u0437\\u0431\\u0443\\u0440\\u0433\\u0435\\u0440]": true,
+  "test_menu.py::test_view_cheeseburger_card[burger_king_...-\\u0427\\u0438\\u0437\\u0431\\u0443\\u0440\\u0433\\u0435\\u0440]": true
+}
