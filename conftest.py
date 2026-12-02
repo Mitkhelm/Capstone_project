@@ -1,7 +1,7 @@
 import pytest
 import requests
-from search_api import SearchAPI
-from menu_api import MenuAPI
+from API.pages.search_api import SearchAPI
+from API.pages.menu_api import MenuAPI
 
 BASE_URL = "https://market-delivery.yandex.ru"
 API_KEY = "y0__wgBEMG-liYYv99QIPnB4-0ZMNG8yJYIGCR9nwTj_t0iTeenBctbBA_Nxi4"
