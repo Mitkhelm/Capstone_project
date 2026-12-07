@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Pytest
+.pytest_cache/
+
+# Playwright & сессии браузера (куки, адреса, капча)
+UI/browser_state.json
+state.json
+playwright-report/
+test-results/
+
+# Секреты и переменные окружения
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Allure
+allure-results/
+allure-report/
